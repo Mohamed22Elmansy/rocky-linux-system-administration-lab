@@ -1,0 +1,20 @@
+===== NETWORK CONNECTIVITY ASSESSMENT =====
+
+1. DEFAULT GATEWAY TEST
+   Status: PASS
+   Packets: 4 transmitted, 4 received
+   Packet Loss: 0%
+
+2. DNS RESOLUTION TEST
+   Target: rockylinux.org
+   Status: PASS
+   DNS resolution completed successfully.
+
+3. INTERNET CONNECTIVITY TEST
+   Protocol: HTTPS
+   Status: PASS
+   HTTP Response: 200 OK
+
+===== OVERALL RESULT =====
+Network connectivity checks completed successfully.
+Gateway, DNS resolution, and HTTPS connectivity are operational.

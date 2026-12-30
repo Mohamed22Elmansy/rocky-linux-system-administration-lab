@@ -1,0 +1,35 @@
+===== USER AND GROUP AUDIT =====
+
+SYSTEM ADMINISTRATOR
+Username: lab-admin
+UID: 1000
+Administrative Group: wheel
+Sudo Access: Enabled
+
+DEPARTMENT USERS
+
+Username: it-user1
+UID: 1001
+Department: IT
+
+Username: it-user2
+UID: 1002
+Department: IT
+
+Username: backup-user1
+UID: 1003
+Department: Backup
+
+GROUP CONFIGURATION
+
+wheel
+Purpose: System administration privileges
+
+IT
+Members: it-user1, it-user2
+
+Backup
+Members: backup-user1
+
+===== AUDIT RESULT =====
+User and group configuration documented successfully.

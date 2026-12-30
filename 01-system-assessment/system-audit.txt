@@ -1,0 +1,111 @@
+===== SYSTEM ASSESSMENT =====
+Wed Dec 30 07:11:51 PM EET 2026
+===== HOSTNAME =====
+ Static hostname: lab-server.local
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: [REDACTED]
+         Boot ID: [REDACTED]
+  Virtualization: vmware
+Operating System: Rocky Linux 9.8 (Blue Onyx)
+     CPE OS Name: cpe:/o:rocky:rocky:9::baseos
+          Kernel: Linux 5.14.0-687.66.1.el9_8.x86_64
+    Architecture: x86-64
+ Hardware Vendor: VMware, Inc.
+  Hardware Model: VMware Virtual Platform
+Firmware Version: 6.00
+===== OS VERSION =====
+NAME="Rocky Linux"
+VERSION="9.8 (Blue Onyx)"
+RELEASE_TYPE="stable"
+ID="rocky"
+ID_LIKE="rhel centos fedora"
+VERSION_ID="9.8"
+PLATFORM_ID="platform:el9"
+PRETTY_NAME="Rocky Linux 9.8 (Blue Onyx)"
+ANSI_COLOR="0;32"
+LOGO="fedora-logo-icon"
+CPE_NAME="cpe:/o:rocky:rocky:9::baseos"
+HOME_URL="https://rockylinux.org/"
+VENDOR_NAME="RESF"
+VENDOR_URL="https://resf.org/"
+BUG_REPORT_URL="https://bugs.rockylinux.org/"
+SUPPORT_END="2032-05-31"
+ROCKY_SUPPORT_PRODUCT="Rocky-Linux-9"
+ROCKY_SUPPORT_PRODUCT_VERSION="9.8"
+REDHAT_SUPPORT_PRODUCT="Rocky Linux"
+REDHAT_SUPPORT_PRODUCT_VERSION="9.8"
+===== KERNEL =====
+5.14.0-687.66.1.el9_8.x86_64
+===== CPU =====
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           45 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  8
+On-line CPU(s) list:                     0-7
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i7-10850H CPU @ 2.70GHz
+CPU family:                              6
+Model:                                   165
+Thread(s) per core:                      1
+Core(s) per socket:                      2
+Socket(s):                               4
+Stepping:                                2
+BogoMIPS:                                5424.00
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec xgetbv1 xsaves arat pku ospke md_clear flush_l1d arch_capabilities
+Hypervisor vendor:                       VMware
+Virtualization type:                     full
+L1d cache:                               256 KiB (8 instances)
+L1i cache:                               256 KiB (8 instances)
+L2 cache:                                2 MiB (8 instances)
+L3 cache:                                48 MiB (4 instances)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-7
+Vulnerability Gather data sampling:      Unknown: Dependent on hypervisor status
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             KVM: Mitigation: VMX unsupported
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Unknown: Dependent on hypervisor status
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+===== MEMORY =====
+               total        used        free      shared  buff/cache   available
+Mem:            10Gi       1.5Gi       8.8Gi        24Mi       839Mi       9.3Gi
+Swap:          3.0Gi          0B       3.0Gi
+===== DISK SPACE =====
+Filesystem           Size  Used Avail Use% Mounted on
+devtmpfs             5.4G     0  5.4G   0% /dev
+tmpfs                5.4G     0  5.4G   0% /dev/shm
+tmpfs                2.2G  9.8M  2.2G   1% /run
+/dev/mapper/rl-root   26G  6.7G   20G  26% /
+/dev/nvme0n1p1       960M  680M  281M  71% /boot
+tmpfs                1.1G  100K  1.1G   1% /run/user/1000
+===== BLOCK DEVICES =====
+NAME        MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+sr0          11:0    1 1024M  0 rom
+nvme0n1     259:0    0   30G  0 disk
+├─nvme0n1p1 259:1    0    1G  0 part /boot
+└─nvme0n1p2 259:2    0   29G  0 part
+  ├─rl-root 253:0    0   26G  0 lvm  /
+  └─rl-swap 253:1    0    3G  0 lvm  [SWAP]
+===== NETWORK INTERFACES =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+ens160           UP             192.0.2.10/24 fe80::c539:a013:4ce6:6713/64
+===== ROUTING =====
+default via 192.0.2.1 dev ens160 proto static metric 100
+192.0.2.0/24 dev ens160 proto kernel scope link src 192.0.2.10 metric 100
+===== FAILED SERVICES =====
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+0 loaded units listed.

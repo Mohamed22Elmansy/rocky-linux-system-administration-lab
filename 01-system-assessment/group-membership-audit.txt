@@ -1,0 +1,36 @@
+===== GROUP MEMBERSHIP AUDIT =====
+
+USER: lab-admin
+Primary Group: lab-admin
+Supplementary Groups: wheel
+
+USER: it-user1
+Primary Group: it-user1
+Supplementary Groups: IT
+
+USER: it-user2
+Primary Group: it-user2
+Supplementary Groups: IT
+
+USER: backup-user1
+Primary Group: backup-user1
+Supplementary Groups: Backup
+
+===== DEPARTMENT GROUPS =====
+
+IT
+Members: it-user1, it-user2
+
+Backup
+Members: backup-user1
+
+===== HOME DIRECTORY SECURITY =====
+
+Home directories are isolated.
+Permissions: 700
+Owner access: Full
+Group access: None
+Other access: None
+
+===== AUDIT RESULT =====
+Group memberships and home directory permissions documented.

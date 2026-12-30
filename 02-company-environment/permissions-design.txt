@@ -1,0 +1,53 @@
+===== COMPANY ENVIRONMENT PERMISSIONS DESIGN =====
+
+1. DEPARTMENT DIRECTORIES
+
+IT Department:
+Owner: root
+Group: IT
+Permissions: 2770
+
+Backup Department:
+Owner: root
+Group: Backup
+Permissions: 2770
+
+SetGID ensures new files inherit the directory group.
+
+2. SHARED DIRECTORY
+
+Owner: root
+Group: IT
+Permissions: 2770
+
+Access Control Lists:
+IT Group: Read, Write, Execute
+Backup Group: Read, Write, Execute
+
+Default ACLs ensure permissions are inherited by new files.
+
+3. LOGS DIRECTORY
+
+Owner: root
+Group: IT
+Permissions: 2770
+
+Access Control Lists:
+IT Group: Read, Write, Execute
+Backup Group: Read, Execute
+
+Backup users can read log files but cannot modify them.
+
+4. HOME DIRECTORY ACCESS
+
+Department users receive execute-only ACL access
+to the lab parent directory when required.
+Private home directory contents remain protected.
+
+===== SECURITY DESIGN =====
+Least privilege.
+Department isolation.
+Controlled shared access.
+Restricted log modification.
+SetGID inheritance.
+Default ACL inheritance.

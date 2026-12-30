@@ -1,0 +1,57 @@
+===== ACCESS CONTROL LIST AUDIT =====
+
+1. IT DIRECTORY
+Owner: root
+Group: IT
+Permissions: 2770
+SetGID: Enabled
+
+2. BACKUP DIRECTORY
+Owner: root
+Group: Backup
+Permissions: 2770
+SetGID: Enabled
+
+3. SHARED DIRECTORY
+Owner: root
+Group: IT
+Permissions: 2770
+
+IT Group:
+Access: rwx
+
+Backup Group:
+Access: rwx
+
+Default ACL: Configured
+ACL Inheritance: Enabled
+
+4. LOGS DIRECTORY
+Owner: root
+Group: IT
+Permissions: 2770
+
+IT Group:
+Access: rwx
+
+Backup Group:
+Directory Access: r-x
+Regular File Effective Access: r--
+
+Default ACL: Configured
+ACL Inheritance: Enabled
+
+5. FILE-LEVEL VERIFICATION
+
+Shared File:
+IT: Read and Write
+Backup: Read and Write
+
+System Log:
+IT: Read and Write
+Backup: Read Only
+
+===== AUDIT RESULT =====
+Actual ACL configuration verified successfully.
+Directory permissions and file-level access match
+the intended department access-control design.

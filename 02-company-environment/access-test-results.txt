@@ -1,0 +1,31 @@
+===== ACCESS CONTROL TEST RESULTS =====
+
+1. DEPARTMENT ACCESS
+
+IT users -> IT directory: PASS
+Backup user -> Backup directory: PASS
+
+2. DEPARTMENT ISOLATION
+
+Backup user -> IT directory: DENIED
+IT user -> Backup directory: DENIED
+
+3. SHARED DIRECTORY
+
+IT user creates shared file: PASS
+Backup user creates shared file: PASS
+Cross-department file modification: PASS
+
+4. LOG ACCESS CONTROL
+
+IT user writes system log: PASS
+Backup user reads system log: PASS
+Backup user modifies system log: DENIED
+
+5. PERMISSION INHERITANCE
+
+SetGID group inheritance: PASS
+Default ACL inheritance: PASS
+
+===== OVERALL RESULT =====
+All documented access-control tests behaved as expected.
